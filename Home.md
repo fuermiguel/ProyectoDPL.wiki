@@ -36,6 +36,8 @@ https://expressjs.com/es/
 ### Router-level middleware
 Usamos los métodos GET, POST ,PUT y DELETE del router.
 
+Un ejemplo del GET. Cuando ponemos en la ruta _api/restaurante_ el servidor nos reponde con los retaurantes(En nuestro proyecto solo trabajamos con uno).
+
 <pre><code>
 router.get('/restaurante', (req, res, next) => { 
     Restaurante.find({}).then((restaurante) => {
