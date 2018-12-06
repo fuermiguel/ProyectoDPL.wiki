@@ -8,6 +8,9 @@ Con este sencillo código tenemos un servidor escuchando por el puerto 3000 por 
 <pre><code>
 const express = require('express');
 
+//crea la app
+const app = express();
+
 //Configurando el puerto del servidor
 const port = process.env.PORT || 3000;
 
