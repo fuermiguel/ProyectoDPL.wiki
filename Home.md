@@ -1,5 +1,31 @@
 # API REST con NODE MONGODB y MONGOOSE
 
+## Node
+Concebido como un entorno de ejecución de JavaScript orientado a eventos asíncronos, Node está diseñado para construir aplicaciones en red escalables.
+
+Con este sencillo código tenemos un servidos escuchando por el puerto 3000 por defecto.
+`const express = require('express');
+
+//Configurando el puerto del servidor
+const port = process.env.PORT || 3000;
+
+app.listen(port, () => {
+    console.log(`Servidor escuchando por el puerto ${port} ....`);
+});`
+
+Sobre este servidor y con el módulo express podemos comenzar a construir la aplicación de red.
+
+https://nodejs.org/es/about/
+
+##Express
+
+Express es una infraestructura de aplicaciones web Node.js mínima y flexible que proporciona un conjunto sólido de características para las aplicaciones web y móviles.
+
+API
+Con miles de métodos de programa de utilidad HTTP y middleware a su disposición, la creación de una API sólida es rápida y sencilla.
+
+https://expressjs.com/es/
+
 ## MongoDb
 Es un base de datos que almacena datos como documentos. Lo más común es que estos documentos se parezcan a una estructura similar a JSON.
 
