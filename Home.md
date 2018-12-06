@@ -3,7 +3,8 @@
 ## Node
 Concebido como un entorno de ejecución de JavaScript orientado a eventos asíncronos, Node está diseñado para construir aplicaciones en red escalables.
 
-Con este sencillo código tenemos un servidos escuchando por el puerto 3000 por defecto.
+Con este sencillo código tenemos un servidor escuchando por el puerto 3000 por defecto.
+
 `const express = require('express');
 
 //Configurando el puerto del servidor
