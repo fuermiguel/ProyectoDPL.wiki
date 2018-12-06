@@ -4,8 +4,8 @@
 Concebido como un entorno de ejecución de JavaScript orientado a eventos asíncronos, Node está diseñado para construir aplicaciones en red escalables.
 
 Con este sencillo código tenemos un servidor escuchando por el puerto 3000 por defecto.
-`
 
+<pre><code>
 const express = require('express');
 
 //Configurando el puerto del servidor
@@ -14,8 +14,6 @@ const port = process.env.PORT || 3000;
 app.listen(port, () => {
     console.log(`Servidor escuchando por el puerto ${port} ....`);
 });
-
-`
 </code></pre>
 
 Sobre este servidor y con el módulo express podemos comenzar a construir la aplicación de red.
