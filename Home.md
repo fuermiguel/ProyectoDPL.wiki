@@ -37,8 +37,7 @@ https://expressjs.com/es/
 Usamos los métodos GET, POST ,PUT y DELETE del router.
 
 <pre><code>
-router.get('/restaurante', (req, res, next) => {
-    //Buscamos documento padre 
+router.get('/restaurante', (req, res, next) => { 
     Restaurante.find({}).then((restaurante) => {
         res.status(200).send({ restaurante: restaurante });
     }).catch(next);
