@@ -1,0 +1,49 @@
+# API REST con NODE MONGODB y MONGOOSE
+
+## MongoDb
+Es un base de datos que almacena datos como documentos. Lo más común es que estos documentos se parezcan a una estructura similar a JSON.
+
+Los documentos irán dentro de una colección. Sería lo equivalente a tablas y registros en una base de datos relacional.
+
+Entre algunas de las ventajas de usar MongoDB está la flexibilidad en la estructura, dentro de una colleción pued haber documentos con diferentes estructuras de datos. En la relacionales las tablas tienen un número fijo de campos que complica su modificación.
+
+## Mongoose
+Es un Object Document Mapper(ODM). Esto significa que se pueden definir objetos con un esquema fuertemente tipado que se asigna a un documento MongoDB.
+
+https://code.tutsplus.com/es/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527
+
+ShemaTypes:
+
+    * String (Cadena)
+    * Number (Número)
+    * Date (Fecha)
+    * Buffer
+    * Boolean (Booleano)
+    *Mixed (Mixto)
+    *ObjectId
+    *Array (Matriz)
+
+Cada tipo de datos le permite especificar:
+
+    * Un valor predeterminado
+    * Una función de validación personalizada
+    * Indica que se requiere un campo
+    * Una función get que le permite manipular los datos antes de que se devuelva como un objeto
+    * Una función de conjunto que le permite manipular los datos antes de guardarlos en la base de datos
+    * Crear índices para permitir que los datos se obtengan más rápido
+
+
+## Schemas
+Todo en Mongoose comienza con un Schema. Cada Schema mapea una colección MongoDB y define el formato del documento para una colección.
+
+Para usar la definición del Schema necesitamos convertirlo en un Modelo, que será con lo que trabajemos ya que una instancia de un modelo es un documento.
+
+## Documents
+Son instancias de su modelo 
+
+## Sub Docs
+Son documentos embebidos dentro de otros documentos. Esto significa que podemos anidar Schemas dentro deotors Schemas. Mongoose tiene dos conceptos de subdocumentos: Arrays de subdocumentos y un único subdocumento anidado.
+El subdocumento es similar a un documento normal, pero su mayor diferencia es que el **subdocumento no puede ser guardado de forma individual, es guardado cuando el documento padre es guardado**. En otras palabras el subdocumento no tiene vida al margen del documento padre.
+
+
+
