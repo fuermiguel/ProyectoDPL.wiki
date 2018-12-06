@@ -33,6 +33,20 @@ En este proyecto se usa un Middleware para el manejo de los enrutamientos.
 
 https://expressjs.com/es/
 
+### Router-level middleware
+Usamos los métodos GET, POST ,PUT y DELETE del router.
+
+<pre><code>
+router.get('/restaurante', (req, res, next) => {
+    //Buscamos documento padre 
+    Restaurante.find({}).then((restaurante) => {
+        res.status(200).send({ restaurante: restaurante });
+    }).catch(next);
+});
+</code ></pre>
+
+
+
 ## MongoDb
 Es un base de datos que almacena datos como documentos. Lo más común es que estos documentos se parezcan a una estructura similar a JSON.
 
