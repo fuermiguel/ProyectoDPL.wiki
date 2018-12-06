@@ -27,6 +27,10 @@ Express es una infraestructura de aplicaciones web Node.js mínima y flexible qu
 API
 Con miles de métodos de programa de utilidad HTTP y middleware a su disposición, la creación de una API sólida es rápida y sencilla.
 
+En este proyecto se usa un Middleware para el manejo de los enrutamientos.
+
+` app.use('/api', require('./routes/api')); `
+
 https://expressjs.com/es/
 
 ## MongoDb
