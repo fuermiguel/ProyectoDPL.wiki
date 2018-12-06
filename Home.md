@@ -46,7 +46,7 @@ router.get('/restaurante', (req, res, next) => {
 });
 </code ></pre>
 
-Nota:Para omitir el resto de las funciones de middleware del enrutador, llamar a next ('enrutador') para pasar el control nuevamente fuera de la instancia del enrutador.
+**Nota:** Para omitir el resto de las funciones de middleware del enrutador, llamar a next ('enrutador') para pasar el control nuevamente fuera de la instancia del enrutador.
 
 ## MongoDb
 Es un base de datos que almacena datos como documentos. Lo más común es que estos documentos se parezcan a una estructura similar a JSON.
