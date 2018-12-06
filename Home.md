@@ -1,4 +1,4 @@
-# API REST con NODE MONGODB y MONGOOSE
+# API REST con NODE, MONGODB y MONGOOSE
 
 ## Node
 Concebido como un entorno de ejecución de JavaScript orientado a eventos asíncronos, Node está diseñado para construir aplicaciones en red escalables.
