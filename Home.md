@@ -63,7 +63,7 @@ Es un Object Document Mapper(ODM). Esto significa que se pueden definir objetos 
 
 https://code.tutsplus.com/es/articles/an-introduction-to-mongoose-for-mongodb-and-nodejs--cms-29527
 
-ShemaTypes:
+**ShemaTypes:**
 
 *  String (cadena)
 *  Number (Número)
@@ -73,7 +73,7 @@ ShemaTypes:
 *  ObjectId
 *  Array (Matriz)
 
-Cada tipo de datos le permite especificar:
+**Cada tipo de datos le permite especificar:**
 
 *  Un valor predeterminado
 *  Una funcción de valdación personalizada
