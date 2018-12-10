@@ -65,14 +65,14 @@ https://code.tutsplus.com/es/articles/an-introduction-to-mongoose-for-mongodb-an
 
 ShemaTypes:
 
-    * String (Cadena)
-    * Number (Número)
-    * Date (Fecha)
-    * Buffer
-    * Boolean (Booleano)
-    *Mixed (Mixto)
-    *ObjectId
-    *Array (Matriz)
+*     String (Cadena)
+*     Number (Número)
+*     Date (Fecha)
+*     Buffer
+*     Boolean (Booleano)
+*     Mixed (Mixto)
+*     ObjectId
+*     Array (Matriz)
 
 Cada tipo de datos le permite especificar:
 
