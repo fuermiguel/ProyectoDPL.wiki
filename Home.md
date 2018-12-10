@@ -65,28 +65,21 @@ https://code.tutsplus.com/es/articles/an-introduction-to-mongoose-for-mongodb-an
 
 ShemaTypes:
 
-*     String (Cadena)
-*     Number (Número)
-*     Date (Fecha)
-*     Buffer
-*     Boolean (Booleano)
-*     Mixed (Mixto)
-*     ObjectId
-*     Array (Matriz)
+*  String (cadena)
+*  Number (Número)
+*  Date (Fecha)
+*  Buffer
+*  Boolean (Booleano)
+*  ObjectId
+*  Array (Matriz)
 
 Cada tipo de datos le permite especificar:
 
 *  Un valor predeterminado
 *  Una funcción de valdación personalizada
 *  Indica que se requiere un campo
-
-*     Un valor predeterminado
-*     Una función de validación personalizada
-*     Indica que se requiere un campo
-*     Una función get que le permite manipular los datos antes de que se devuelva como un objeto
-*     Una función de conjunto que le permite manipular los datos antes de guardarlos en la base de datos
-*     Crear índices para permitir que los datos se obtengan más rápido
-
+*  Una función get que le permite manipular los datos antes de guardarlos en la base de datos
+*  Crear índices para permitir que los datos se obtengan más rápido
 
 ## Schemas
 Todo en Mongoose comienza con un Schema. Cada Schema mapea una colección MongoDB y define el formato del documento para una colección.
