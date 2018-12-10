@@ -76,12 +76,12 @@ ShemaTypes:
 
 Cada tipo de datos le permite especificar:
 
-    * Un valor predeterminado
-    * Una función de validación personalizada
-    * Indica que se requiere un campo
-    * Una función get que le permite manipular los datos antes de que se devuelva como un objeto
-    * Una función de conjunto que le permite manipular los datos antes de guardarlos en la base de datos
-    * Crear índices para permitir que los datos se obtengan más rápido
+*     Un valor predeterminado
+*     Una función de validación personalizada
+*     Indica que se requiere un campo
+*     Una función get que le permite manipular los datos antes de que se devuelva como un objeto
+*     Una función de conjunto que le permite manipular los datos antes de guardarlos en la base de datos
+*     Crear índices para permitir que los datos se obtengan más rápido
 
 
 ## Schemas
