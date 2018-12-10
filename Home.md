@@ -76,6 +76,10 @@ ShemaTypes:
 
 Cada tipo de datos le permite especificar:
 
+*  Un valor predeterminado
+*  Una funcción de valdación personalizada
+*  Indica que se requiere un campo
+
 *     Un valor predeterminado
 *     Una función de validación personalizada
 *     Indica que se requiere un campo
